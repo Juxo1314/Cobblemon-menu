@@ -1,0 +1,12 @@
+{
+  "_comment": "Edita este archivo para cambiar la pestaña de Información. Cada seccion tiene title y text (usa \\n para saltos de linea).",
+  "sections": [
+    {"title": "Bienvenida", "text": "Bienvenido a Cobbleverse.\n\nEste menu se abre con la tecla K (puedes cambiarla en Opciones > Controles).\n\nDesde aqui puedes ver los jefes y tu level cap, la Pokédex, dónde aparece cada Pokémon, la tabla de tipos, las recetas y mucho más."},
+    {"title": "Level Cap", "text": "El level cap es el nivel máximo que pueden alcanzar tus Pokémon en este momento.\n\nSube al derrotar a los jefes de la aventura (líderes, rival, comandantes del Team Rocket...). En la pestaña Level Cap verás a cada jefe, su nivel y si ya lo derrotaste."},
+    {"title": "PokéRadar", "text": "La Pokébrújula te dice en qué biomas aparece cada Pokémon y qué condiciones necesita: hora del día, clima, bloques cercanos, altura y más.\n\nTambién puedes abrirla desde la Pokédex con el botón de brújula junto al de shiny y Mega."},
+    {"title": "Hogar", "text": "Usa /sethome para guardar tu hogar donde estés parado. Si ya tenías uno, el anterior se reemplaza por el nuevo.\n\nEl botón de la casita del menú principal te lleva a tu hogar (es lo mismo que escribir /home)."},
+    {"title": "Calculadora", "text": "Calcula el daño como en Pokémon Showdown.\n\nEscribe el nombre de un Pokémon en cada buscador y elige una sugerencia. Debajo verás su vida, su modelo y 4 movimientos con el daño que haría al rival.\n\nBotón ?: IVs, EVs, mejoras, naturaleza, habilidad, objeto, estado y nivel.\nBotones a la derecha del modelo: forma, Megaevolución y Dinamax.\nBotón de la Poké Ball (centro): clima, campos, pantallas, Reflejo, Velo Aurora y más.\n\nClic izquierdo en un movimiento lo elige, clic derecho lo cambia."},
+    {"title": "Mensajes", "text": "Mira qué jugadores están conectados y mándales mensajes privados.\n\nCuando recibas un mensaje sonará un aviso y verás un número rojo sobre el botón de mensajes."},
+    {"title": "La trama del evento", "text": "Escribe aquí la historia del evento.\n\nEdita el archivo menu/info.json dentro del mod para cambiar este texto."}
+  ]
+}

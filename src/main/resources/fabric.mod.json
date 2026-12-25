@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "cobbleverse_menu",
+  "version": "${version}",
+  "name": "Cobbleverse Menu",
+  "description": "Menu interactivo (tecla K): items, Level Cap de RCT, Pokedex, PokeRadar, tipos, misiones, calculadora, mensajes y hogar (/sethome, /home).",
+  "authors": ["Cobbleverse Menu"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.cobbleversemenu.CobbleverseMenu"],
+    "client": ["com.cobbleversemenu.CobbleverseMenuClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "cobblemon": "*",
+    "rctmod": "*"
+  }
+}

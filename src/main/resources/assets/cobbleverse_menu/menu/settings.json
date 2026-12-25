@@ -1,0 +1,7 @@
+{
+ "_comment": "Ajustes del modelo 3D de Pokemon. model_scale: tamano (0.45 = 45% del cuadro). model_y: punto de anclaje (0..1); mas bajo = el modelo sube en el cuadro. model_pitch/model_yaw: rotacion en grados.",
+ "model_scale": 0.45,
+ "model_y": 0.11,
+ "model_pitch": 13,
+ "model_yaw": 35
+}
