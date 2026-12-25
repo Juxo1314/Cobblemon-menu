@@ -1,0 +1,22 @@
+{
+ "parent": "cobbleverse_menu:aventura/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:book"
+  },
+  "title": {
+   "text": "Coleccionista"
+  },
+  "description": {
+   "text": "Registra 10 especies en la Pokédex."
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "goal": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

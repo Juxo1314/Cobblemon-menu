@@ -1,0 +1,22 @@
+{
+ "parent": "cobbleverse_menu:torre/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:iron_sword"
+  },
+  "title": {
+   "text": "Racha de 7"
+  },
+  "description": {
+   "text": "Alcanza una racha de 7 victorias."
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "goal": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}
