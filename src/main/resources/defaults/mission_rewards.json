@@ -1,0 +1,4543 @@
+{
+ "_ayuda": "Pon aqui la recompensa de cada mision. \"bolsa\": tier de la bolsa de recompensas (1 a 5, 0 = sin bolsa). \"items\": lista de objetos extra con {\"id\":\"mod:objeto\",\"cantidad\":N}. Las claves que empiezan con _ son solo separadores y se ignoran. No cambies las claves de las misiones.",
+ "_ejemplo": {
+  "bolsa": 2,
+  "items": [
+   {
+    "id": "minecraft:diamond",
+    "cantidad": 2
+   },
+   {
+    "id": "cobblemon:rare_candy",
+    "cantidad": 1
+   }
+  ]
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Normal ===": "",
+ "aventura/Maestro Pokemon/Tipo Normal|Captura 10 Pokemons de Tipo Normal": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Normal|Captura 20 Pokemons de Tipo Normal": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Normal|Captura 30 Pokemons de Tipo Normal": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Normal|Captura 50 Pokemons de Tipo Normal": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Normal|Captura 100 Pokemons de Tipo Normal": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Normal|Captura 150 Pokemons de Tipo Normal": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Normal|Captura 200 Pokemons de Tipo Normal": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Normal|Captura 250 Pokemons de Tipo Normal": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Normal|Captura 300 Pokemons de Tipo Normal": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Normal|Captura 500 Pokemons de Tipo Normal": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Fuego ===": "",
+ "aventura/Maestro Pokemon/Tipo Fuego|Captura 10 Pokemons de Tipo Fuego": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fuego|Captura 20 Pokemons de Tipo Fuego": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fuego|Captura 30 Pokemons de Tipo Fuego": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fuego|Captura 50 Pokemons de Tipo Fuego": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fuego|Captura 100 Pokemons de Tipo Fuego": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fuego|Captura 150 Pokemons de Tipo Fuego": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fuego|Captura 200 Pokemons de Tipo Fuego": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fuego|Captura 250 Pokemons de Tipo Fuego": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fuego|Captura 300 Pokemons de Tipo Fuego": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fuego|Captura 500 Pokemons de Tipo Fuego": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Agua ===": "",
+ "aventura/Maestro Pokemon/Tipo Agua|Captura 10 Pokemons de Tipo Agua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Agua|Captura 20 Pokemons de Tipo Agua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Agua|Captura 30 Pokemons de Tipo Agua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Agua|Captura 50 Pokemons de Tipo Agua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Agua|Captura 100 Pokemons de Tipo Agua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Agua|Captura 150 Pokemons de Tipo Agua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Agua|Captura 200 Pokemons de Tipo Agua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Agua|Captura 250 Pokemons de Tipo Agua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Agua|Captura 300 Pokemons de Tipo Agua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Agua|Captura 500 Pokemons de Tipo Agua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Electrico ===": "",
+ "aventura/Maestro Pokemon/Tipo Electrico|Captura 10 Pokemons de Tipo Electrico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Electrico|Captura 20 Pokemons de Tipo Electrico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Electrico|Captura 30 Pokemons de Tipo Electrico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Electrico|Captura 50 Pokemons de Tipo Electrico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Electrico|Captura 100 Pokemons de Tipo Electrico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Electrico|Captura 150 Pokemons de Tipo Electrico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Electrico|Captura 200 Pokemons de Tipo Electrico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Electrico|Captura 250 Pokemons de Tipo Electrico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Electrico|Captura 300 Pokemons de Tipo Electrico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Electrico|Captura 500 Pokemons de Tipo Electrico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Planta ===": "",
+ "aventura/Maestro Pokemon/Tipo Planta|Captura 10 Pokemons de Tipo Planta": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Planta|Captura 20 Pokemons de Tipo Planta": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Planta|Captura 30 Pokemons de Tipo Planta": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Planta|Captura 50 Pokemons de Tipo Planta": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Planta|Captura 100 Pokemons de Tipo Planta": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Planta|Captura 150 Pokemons de Tipo Planta": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Planta|Captura 200 Pokemons de Tipo Planta": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Planta|Captura 250 Pokemons de Tipo Planta": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Planta|Captura 300 Pokemons de Tipo Planta": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Planta|Captura 500 Pokemons de Tipo Planta": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Hielo ===": "",
+ "aventura/Maestro Pokemon/Tipo Hielo|Captura 10 Pokemons de Tipo Hielo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hielo|Captura 20 Pokemons de Tipo Hielo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hielo|Captura 30 Pokemons de Tipo Hielo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hielo|Captura 50 Pokemons de Tipo Hielo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hielo|Captura 100 Pokemons de Tipo Hielo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hielo|Captura 150 Pokemons de Tipo Hielo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hielo|Captura 200 Pokemons de Tipo Hielo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hielo|Captura 250 Pokemons de Tipo Hielo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hielo|Captura 300 Pokemons de Tipo Hielo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hielo|Captura 500 Pokemons de Tipo Hielo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Lucha ===": "",
+ "aventura/Maestro Pokemon/Tipo Lucha|Captura 10 Pokemons de Tipo Lucha": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Lucha|Captura 20 Pokemons de Tipo Lucha": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Lucha|Captura 30 Pokemons de Tipo Lucha": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Lucha|Captura 50 Pokemons de Tipo Lucha": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Lucha|Captura 100 Pokemons de Tipo Lucha": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Lucha|Captura 150 Pokemons de Tipo Lucha": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Lucha|Captura 200 Pokemons de Tipo Lucha": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Lucha|Captura 250 Pokemons de Tipo Lucha": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Lucha|Captura 300 Pokemons de Tipo Lucha": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Lucha|Captura 500 Pokemons de Tipo Lucha": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Veneno ===": "",
+ "aventura/Maestro Pokemon/Tipo Veneno|Captura 10 Pokemons de Tipo Veneno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Veneno|Captura 20 Pokemons de Tipo Veneno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Veneno|Captura 30 Pokemons de Tipo Veneno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Veneno|Captura 50 Pokemons de Tipo Veneno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Veneno|Captura 100 Pokemons de Tipo Veneno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Veneno|Captura 150 Pokemons de Tipo Veneno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Veneno|Captura 200 Pokemons de Tipo Veneno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Veneno|Captura 250 Pokemons de Tipo Veneno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Veneno|Captura 300 Pokemons de Tipo Veneno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Veneno|Captura 500 Pokemons de Tipo Veneno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Tierra ===": "",
+ "aventura/Maestro Pokemon/Tipo Tierra|Captura 10 Pokemons de Tipo Tierra": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Tierra|Captura 20 Pokemons de Tipo Tierra": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Tierra|Captura 30 Pokemons de Tipo Tierra": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Tierra|Captura 50 Pokemons de Tipo Tierra": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Tierra|Captura 100 Pokemons de Tipo Tierra": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Tierra|Captura 150 Pokemons de Tipo Tierra": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Tierra|Captura 200 Pokemons de Tipo Tierra": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Tierra|Captura 250 Pokemons de Tipo Tierra": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Tierra|Captura 300 Pokemons de Tipo Tierra": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Tierra|Captura 500 Pokemons de Tipo Tierra": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Volador ===": "",
+ "aventura/Maestro Pokemon/Tipo Volador|Captura 10 Pokemons de Tipo Volador": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Volador|Captura 20 Pokemons de Tipo Volador": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Volador|Captura 30 Pokemons de Tipo Volador": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Volador|Captura 50 Pokemons de Tipo Volador": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Volador|Captura 100 Pokemons de Tipo Volador": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Volador|Captura 150 Pokemons de Tipo Volador": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Volador|Captura 200 Pokemons de Tipo Volador": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Volador|Captura 250 Pokemons de Tipo Volador": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Volador|Captura 300 Pokemons de Tipo Volador": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Volador|Captura 500 Pokemons de Tipo Volador": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Psiquico ===": "",
+ "aventura/Maestro Pokemon/Tipo Psiquico|Captura 10 Pokemons de Tipo Psiquico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Psiquico|Captura 20 Pokemons de Tipo Psiquico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Psiquico|Captura 30 Pokemons de Tipo Psiquico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Psiquico|Captura 50 Pokemons de Tipo Psiquico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Psiquico|Captura 100 Pokemons de Tipo Psiquico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Psiquico|Captura 150 Pokemons de Tipo Psiquico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Psiquico|Captura 200 Pokemons de Tipo Psiquico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Psiquico|Captura 250 Pokemons de Tipo Psiquico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Psiquico|Captura 300 Pokemons de Tipo Psiquico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Psiquico|Captura 500 Pokemons de Tipo Psiquico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Bicho ===": "",
+ "aventura/Maestro Pokemon/Tipo Bicho|Captura 10 Pokemons de Tipo Bicho": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Bicho|Captura 20 Pokemons de Tipo Bicho": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Bicho|Captura 30 Pokemons de Tipo Bicho": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Bicho|Captura 50 Pokemons de Tipo Bicho": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Bicho|Captura 100 Pokemons de Tipo Bicho": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Bicho|Captura 150 Pokemons de Tipo Bicho": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Bicho|Captura 200 Pokemons de Tipo Bicho": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Bicho|Captura 250 Pokemons de Tipo Bicho": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Bicho|Captura 300 Pokemons de Tipo Bicho": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Bicho|Captura 500 Pokemons de Tipo Bicho": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Roca ===": "",
+ "aventura/Maestro Pokemon/Tipo Roca|Captura 10 Pokemons de Tipo Roca": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Roca|Captura 20 Pokemons de Tipo Roca": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Roca|Captura 30 Pokemons de Tipo Roca": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Roca|Captura 50 Pokemons de Tipo Roca": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Roca|Captura 100 Pokemons de Tipo Roca": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Roca|Captura 150 Pokemons de Tipo Roca": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Roca|Captura 200 Pokemons de Tipo Roca": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Roca|Captura 250 Pokemons de Tipo Roca": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Roca|Captura 300 Pokemons de Tipo Roca": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Roca|Captura 500 Pokemons de Tipo Roca": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Fantasma ===": "",
+ "aventura/Maestro Pokemon/Tipo Fantasma|Captura 10 Pokemons de Tipo Fantasma": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fantasma|Captura 20 Pokemons de Tipo Fantasma": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fantasma|Captura 30 Pokemons de Tipo Fantasma": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fantasma|Captura 50 Pokemons de Tipo Fantasma": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fantasma|Captura 100 Pokemons de Tipo Fantasma": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fantasma|Captura 150 Pokemons de Tipo Fantasma": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fantasma|Captura 200 Pokemons de Tipo Fantasma": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fantasma|Captura 250 Pokemons de Tipo Fantasma": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fantasma|Captura 300 Pokemons de Tipo Fantasma": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Fantasma|Captura 500 Pokemons de Tipo Fantasma": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Dragon ===": "",
+ "aventura/Maestro Pokemon/Tipo Dragon|Captura 10 Pokemons de Tipo Dragon": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Dragon|Captura 20 Pokemons de Tipo Dragon": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Dragon|Captura 30 Pokemons de Tipo Dragon": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Dragon|Captura 50 Pokemons de Tipo Dragon": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Dragon|Captura 100 Pokemons de Tipo Dragon": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Dragon|Captura 150 Pokemons de Tipo Dragon": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Dragon|Captura 200 Pokemons de Tipo Dragon": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Dragon|Captura 250 Pokemons de Tipo Dragon": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Dragon|Captura 300 Pokemons de Tipo Dragon": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Dragon|Captura 500 Pokemons de Tipo Dragon": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Siniestro ===": "",
+ "aventura/Maestro Pokemon/Tipo Siniestro|Captura 10 Pokemons de Tipo Siniestro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Siniestro|Captura 20 Pokemons de Tipo Siniestro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Siniestro|Captura 30 Pokemons de Tipo Siniestro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Siniestro|Captura 50 Pokemons de Tipo Siniestro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Siniestro|Captura 100 Pokemons de Tipo Siniestro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Siniestro|Captura 150 Pokemons de Tipo Siniestro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Siniestro|Captura 200 Pokemons de Tipo Siniestro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Siniestro|Captura 250 Pokemons de Tipo Siniestro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Siniestro|Captura 300 Pokemons de Tipo Siniestro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Siniestro|Captura 500 Pokemons de Tipo Siniestro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Acero ===": "",
+ "aventura/Maestro Pokemon/Tipo Acero|Captura 10 Pokemons de Tipo Acero": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Acero|Captura 20 Pokemons de Tipo Acero": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Acero|Captura 30 Pokemons de Tipo Acero": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Acero|Captura 50 Pokemons de Tipo Acero": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Acero|Captura 100 Pokemons de Tipo Acero": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Acero|Captura 150 Pokemons de Tipo Acero": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Acero|Captura 200 Pokemons de Tipo Acero": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Acero|Captura 250 Pokemons de Tipo Acero": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Acero|Captura 300 Pokemons de Tipo Acero": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Acero|Captura 500 Pokemons de Tipo Acero": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Maestro Pokemon/Tipo Hada ===": "",
+ "aventura/Maestro Pokemon/Tipo Hada|Captura 10 Pokemons de Tipo Hada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hada|Captura 20 Pokemons de Tipo Hada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hada|Captura 30 Pokemons de Tipo Hada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hada|Captura 50 Pokemons de Tipo Hada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hada|Captura 100 Pokemons de Tipo Hada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hada|Captura 150 Pokemons de Tipo Hada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hada|Captura 200 Pokemons de Tipo Hada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hada|Captura 250 Pokemons de Tipo Hada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hada|Captura 300 Pokemons de Tipo Hada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Maestro Pokemon/Tipo Hada|Captura 500 Pokemons de Tipo Hada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Poke ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Poke ball|Consigue 10 Poke balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Poke ball|Consigue 30 Poke balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Poke ball|Consigue 50 Poke balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Citrino ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Citrino ball|Consigue 10 Citrino balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Citrino ball|Consigue 30 Citrino balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Citrino ball|Consigue 50 Citrino balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Verdor ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Verdor ball|Consigue 10 Verdor balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Verdor ball|Consigue 30 Verdor balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Verdor ball|Consigue 50 Verdor balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Azur ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Azur ball|Consigue 10 Azur balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Azur ball|Consigue 30 Azur balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Azur ball|Consigue 50 Azur balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Rosada ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Rosada ball|Consigue 10 Rosada balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Rosada ball|Consigue 30 Rosada balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Rosada ball|Consigue 50 Rosada balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Pizarra ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Pizarra ball|Consigue 10 Pizarra balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Pizarra ball|Consigue 30 Pizarra balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Pizarra ball|Consigue 50 Pizarra balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Honor ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Honor ball|Consigue 10 Honor balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Honor ball|Consigue 30 Honor balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Honor ball|Consigue 50 Honor balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Super ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Super ball|Consigue 10 Super balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Super ball|Consigue 30 Super balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Super ball|Consigue 50 Super balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Ultra ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ultra ball|Consigue 10 Ultra balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ultra ball|Consigue 30 Ultra balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ultra ball|Consigue 50 Ultra balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Safari ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Safari ball|Consigue 10 Safari balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Safari ball|Consigue 30 Safari balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Safari ball|Consigue 50 Safari balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Rapid ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Rapid ball|Consigue 10 Rapid balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Rapid ball|Consigue 30 Rapid balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Rapid ball|Consigue 50 Rapid balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Nivel ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Nivel ball|Consigue 10 Nivel balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Nivel ball|Consigue 30 Nivel balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Nivel ball|Consigue 50 Nivel balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Cebo ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Cebo ball|Consigue 10 Cebo balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Cebo ball|Consigue 30 Cebo balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Cebo ball|Consigue 50 Cebo balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Peso ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Peso ball|Consigue 10 Peso balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Peso ball|Consigue 30 Peso balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Peso ball|Consigue 50 Peso balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Amor ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Amor ball|Consigue 10 Amor balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Amor ball|Consigue 30 Amor balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Amor ball|Consigue 50 Amor balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Amigo ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Amigo ball|Consigue 10 Amigo balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Amigo ball|Consigue 30 Amigo balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Amigo ball|Consigue 50 Amigo balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Luna ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Luna ball|Consigue 10 Luna balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Luna ball|Consigue 30 Luna balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Luna ball|Consigue 50 Luna balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Competi ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Competi ball|Consigue 10 Competi balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Competi ball|Consigue 30 Competi balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Competi ball|Consigue 50 Competi balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Parque ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Parque ball|Consigue 10 Parque balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Parque ball|Consigue 30 Parque balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Parque ball|Consigue 50 Parque balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Malla ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Malla ball|Consigue 10 Malla balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Malla ball|Consigue 30 Malla balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Malla ball|Consigue 50 Malla balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Buceo ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Buceo ball|Consigue 10 Buceo balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Buceo ball|Consigue 30 Buceo balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Buceo ball|Consigue 50 Buceo balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Nido ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Nido ball|Consigue 10 Nido balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Nido ball|Consigue 30 Nido balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Nido ball|Consigue 50 Nido balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Acopio ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Acopio ball|Consigue 10 Acopio balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Acopio ball|Consigue 30 Acopio balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Acopio ball|Consigue 50 Acopio balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Turno ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Turno ball|Consigue 10 Turno balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Turno ball|Consigue 30 Turno balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Turno ball|Consigue 50 Turno balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Lujo ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Lujo ball|Consigue 10 Lujo balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Lujo ball|Consigue 30 Lujo balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Lujo ball|Consigue 50 Lujo balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Ocaso ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ocaso ball|Consigue 10 Ocaso balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ocaso ball|Consigue 30 Ocaso balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ocaso ball|Consigue 50 Ocaso balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Sana ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Sana ball|Consigue 10 Sana balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Sana ball|Consigue 30 Sana balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Sana ball|Consigue 50 Sana balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Veloz ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Veloz ball|Consigue 10 Veloz balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Veloz ball|Consigue 30 Veloz balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Veloz ball|Consigue 50 Veloz balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Ensueño ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ensueño ball|Consigue 10 Ensueño balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ensueño ball|Consigue 30 Ensueño balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ensueño ball|Consigue 50 Ensueño balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Ente ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ente ball|Consigue 10 Ente balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ente ball|Consigue 30 Ente balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ente ball|Consigue 50 Ente balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Master ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Master ball|Consigue 10 Master balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Master ball|Consigue 30 Master balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Master ball|Consigue 50 Master balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Gloria ball ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Gloria ball|Consigue 10 Gloria balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Gloria ball|Consigue 30 Gloria balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Gloria ball|Consigue 50 Gloria balls": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Poke ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Poke ball Antigua|Consigue 10 Poke balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Poke ball Antigua|Consigue 30 Poke balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Poke ball Antigua|Consigue 50 Poke balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Citrino ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Citrino ball Antigua|Consigue 10 Citrino balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Citrino ball Antigua|Consigue 30 Citrino balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Citrino ball Antigua|Consigue 50 Citrino balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Verdor ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Verdor ball Antigua|Consigue 10 Verdor balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Verdor ball Antigua|Consigue 30 Verdor balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Verdor ball Antigua|Consigue 50 Verdor balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Azur ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Azur ball Antigua|Consigue 10 Azur balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Azur ball Antigua|Consigue 30 Azur balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Azur ball Antigua|Consigue 50 Azur balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Rosado ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Rosado ball Antigua|Consigue 10 Rosado balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Rosado ball Antigua|Consigue 30 Rosado balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Rosado ball Antigua|Consigue 50 Rosado balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Pizarra ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Pizarra ball Antigua|Consigue 10 Pizarra balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Pizarra ball Antigua|Consigue 30 Pizarra balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Pizarra ball Antigua|Consigue 50 Pizarra balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Marfil ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Marfil ball Antigua|Consigue 10 Marfil balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Marfil ball Antigua|Consigue 30 Marfil balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Marfil ball Antigua|Consigue 50 Marfil balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Super ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Super ball Antigua|Consigue 10 Super balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Super ball Antigua|Consigue 30 Super balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Super ball Antigua|Consigue 50 Super balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Ultra ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ultra ball Antigua|Consigue 10 Ultra balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ultra ball Antigua|Consigue 30 Ultra balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ultra ball Antigua|Consigue 50 Ultra balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Pluma ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Pluma ball Antigua|Consigue 10 Pluma balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Pluma ball Antigua|Consigue 30 Pluma balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Pluma ball Antigua|Consigue 50 Pluma balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Ala ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ala ball Antigua|Consigue 10 Ala balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ala ball Antigua|Consigue 30 Ala balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Ala ball Antigua|Consigue 50 Ala balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Aero ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Aero ball Antigua|Consigue 10 Aero balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Aero ball Antigua|Consigue 30 Aero balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Aero ball Antigua|Consigue 50 Aero balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Peso ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Peso ball Antigua|Consigue 10 Peso balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Peso ball Antigua|Consigue 30 Peso balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Peso ball Antigua|Consigue 50 Peso balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Kilo ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Kilo ball Antigua|Consigue 10 Kilo balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Kilo ball Antigua|Consigue 30 Kilo balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Kilo ball Antigua|Consigue 50 Kilo balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Quintal ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Quintal ball Antigua|Consigue 10 Quintal balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Quintal ball Antigua|Consigue 30 Quintal balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Quintal ball Antigua|Consigue 50 Quintal balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de Pokeballs/Origen ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de Pokeballs/Origen ball Antigua|Consigue 10 Origen balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Origen ball Antigua|Consigue 30 Origen balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Pokeballs/Coleccion de Pokeballs/Origen ball Antigua|Consigue 50 Origen balls Antiguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Poke ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Poke ball|Consigue una PokeCaña Poke ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Citrino ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Citrino ball|Consigue una PokeCaña Citrino ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Verdor ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Verdor ball|Consigue una PokeCaña Verdor ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Azur ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Azur ball|Consigue una PokeCaña Azur ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Rosada ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Rosada ball|Consigue una PokeCaña Rosada ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Pizarra ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Pizarra ball|Consigue una PokeCaña Pizarra ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Honor ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Honor ball|Consigue una PokeCaña Honor ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Super ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Super ball|Consigue una PokeCaña Super ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Ultra ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Ultra ball|Consigue una PokeCaña Ultra ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Safari ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Safari ball|Consigue una PokeCaña Safari ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Rapid ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Rapid ball|Consigue una PokeCaña Rapid ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Nivel ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Nivel ball|Consigue una PokeCaña Nivel ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Cebo ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Cebo ball|Consigue una PokeCaña Cebo ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Peso ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Peso ball|Consigue una PokeCaña Peso ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Amor ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Amor ball|Consigue una PokeCaña Amor ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Amigo ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Amigo ball|Consigue una PokeCaña Amigo ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Luna ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Luna ball|Consigue una PokeCaña Luna ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Competi ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Competi ball|Consigue una PokeCaña Competi ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Parque ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Parque ball|Consigue una PokeCaña Parque ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Malla ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Malla ball|Consigue una PokeCaña Malla ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Buceo ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Buceo ball|Consigue una PokeCaña Buceo ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Nido ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Nido ball|Consigue una PokeCaña Nido ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Acopio ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Acopio ball|Consigue una PokeCaña Acopio ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Turno ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Turno ball|Consigue una PokeCaña Turno ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Lujo ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Lujo ball|Consigue una PokeCaña Lujo ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Ocaso ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Ocaso ball|Consigue una PokeCaña Ocaso ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Sana ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Sana ball|Consigue una PokeCaña Sana ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Veloz ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Veloz ball|Consigue una PokeCaña Veloz ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Ensueño ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Ensueño ball|Consigue una PokeCaña Ensueño ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Ente ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Ente ball|Consigue una PokeCaña Ente ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Master ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Master ball|Consigue una PokeCaña Master ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Gloria ball ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Gloria ball|Consigue una PokeCaña Gloria ball": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Poke ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Poke ball Antigua|Consigue una PokeCaña Poke ball Antigua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Citrino ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Citrino ball Antigua|Consigue una PokeCaña Citrino ball Antigua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Verdor ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Verdor ball Antigua|Consigue una PokeCaña Verdor ball Antigua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Azur ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Azur ball Antigua|Consigue una PokeCaña Azur ball Antigua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Rosado ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Rosado ball Antigua|Consigue una PokeCaña Rosado ball Antigua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Pizarra ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Pizarra ball Antigua|Consigue una PokeCaña Pizarra ball Antigua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Marfil ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Marfil ball Antigua|Consigue una PokeCaña Marfil ball Antigua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Super ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Super ball Antigua|Consigue una PokeCaña Super ball Antigua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Ultra ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Ultra ball Antigua|Consigue una PokeCaña Ultra ball Antigua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Pluma ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Pluma ball Antigua|Consigue una PokeCaña Pluma ball Antigua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Ala ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Ala ball Antigua|Consigue una PokeCaña Ala ball Antigua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Aero ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Aero ball Antigua|Consigue una PokeCaña Aero ball Antigua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Peso ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Peso ball Antigua|Consigue una PokeCaña Peso ball Antigua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Kilo ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Kilo ball Antigua|Consigue una PokeCaña Kilo ball Antigua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Quintal ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Quintal ball Antigua|Consigue una PokeCaña Quintal ball Antigua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Origen ball Antigua ===": "",
+ "aventura/Pokeballs/Coleccion de PokeCañas/PokeCaña Origen ball Antigua|Consigue una PokeCaña Origen ball Antigua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Herbolario/Bayas/Bayas Casuales ===": "",
+ "aventura/Herbolario/Bayas/Bayas Casuales|Consigue 30 Bayas Frambu": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Casuales|Consigue 30 Bayas Oram": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Casuales|Consigue 30 Bayas Latano": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Casuales|Consigue 30 Bayas Pinia": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Casuales|Consigue 30 Bayas Peragu": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Casuales|Consigue 30 Bayas Zanama": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Casuales|Consigue 30 Bayas Mais": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Casuales|Consigue 30 Bayas Aostan": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Casuales|Consigue 30 Bayas Rautan": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Casuales|Consigue 30 Bayas Monli": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Casuales|Consigue 30 Bayas Wikano": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Casuales|Consigue 30 Bayas Plama": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Casuales|Consigue 30 Bayas Sambia": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Casuales|Consigue 30 Bayas Rudion": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Casuales|Consigue 30 Bayas Andano": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Herbolario/Bayas/Bayas Curativas ===": "",
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Zreza": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Atania": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Meloc": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Safre": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Perasi": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Aranja": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Caquic": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Ziuela": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Pabaya": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Guaya": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Ango": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Wiki": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Higog": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Eggant": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Zidra": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Touga": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Enigma": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Magua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Curativas|Consigue 30 Bayas Jaboca": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Herbolario/Bayas/Bayas Potenciadoras ===": "",
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Grana": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Algama": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Ispero": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Meluce": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Uvav": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Tamate": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Biglia": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Chiri": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Gonlan": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Aslac": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Yapati": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Aricoc": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Zonlan": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Arabol": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Lagro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Maranga": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Potenciadoras|Consigue 30 Bayas Lichi": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Herbolario/Bayas/Bayas Reductoras ===": "",
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Caoca": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Pasio": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Gualot": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Tamar": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Rimoya": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Pomaro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Kebia": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Acardo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Kouba": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Payapa": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Yecana": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Alcho": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Drasi": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Anjiro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Dillo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Bariba": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Hibis": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bayas/Bayas Reductoras|Consigue 30 Bayas Chilan": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Herbolario/Mentas ===": "",
+ "aventura/Herbolario/Mentas|Consigue 20 Hojas de Menta Roja": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 20 Hojas de Menta Azul": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 20 Hojas de Menta Cian": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 20 Hojas de Menta Rosa": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 20 Hojas de Menta Verde": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 20 Hojas de Menta Blanca": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Huraña": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Firme": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Picara": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Audaz": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Osada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Agitada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Floja": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Placida": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Modesta": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Afable": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Alocada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Mansa": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Serena": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Amable": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Cauta": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Grosera": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Miedosa": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Activa": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Alegre": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Ingenua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Mentas|Consigue 10 Menta Seria": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Herbolario/Bonguris ===": "",
+ "aventura/Herbolario/Bonguris|Consigue 50 Bonguris Rojos": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bonguris|Consigue 50 Bonguris Amarillos": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bonguris|Consigue 50 Bonguris Verdes": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bonguris|Consigue 50 Bonguris Azules": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bonguris|Consigue 50 Bonguris Rosados": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bonguris|Consigue 50 Bonguris Negros": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Bonguris|Consigue 50 Bonguris Blancos": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Herbolario/Semillas de Campo ===": "",
+ "aventura/Herbolario/Semillas de Campo|Consigue 20 Semillas Electro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Semillas de Campo|Consigue 20 Semillas Hierba": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Semillas de Campo|Consigue 20 Semillas Bruma": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Herbolario/Semillas de Campo|Consigue 20 Semillas Psique": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Arqueologo/Fosiles ===": "",
+ "aventura/Arqueologo/Fosiles|Consigue El Ambar Viejo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Arqueologo/Fosiles|Consigue El Fosil Helix": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Arqueologo/Fosiles|Consigue El Fosil Domo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Arqueologo/Fosiles|Consigue El Fosil Raiz": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Arqueologo/Fosiles|Consigue El Fosil Garra": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Arqueologo/Fosiles|Consigue El Fosil Craneo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Arqueologo/Fosiles|Consigue El Fosil Coraza": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Arqueologo/Fosiles|Consigue El Fosil Tapa": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Arqueologo/Fosiles|Consigue El Fosil Pluma": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Arqueologo/Fosiles|Consigue El Fosil Mandibula": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Arqueologo/Fosiles|Consigue El Fosil Aleta": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Arqueologo/Fosiles|Consigue El Ornitofosil": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Arqueologo/Fosiles|Consigue El Ictiofosil": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Arqueologo/Fosiles|Consigue El Dracofosil": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Arqueologo/Fosiles|Consigue El Plesiofosil": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Arqueologo/Guijarros ===": "",
+ "aventura/Arqueologo/Guijarros|Consigue 50 Guijarros Rojos": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Arqueologo/Guijarros|Consigue 50 Guijarros Negro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Arqueologo/Guijarros|Consigue 50 Guijarros Celeste": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Arqueologo/Moneda Reliquia ===": "",
+ "aventura/Arqueologo/Moneda Reliquia|Consigue 10000 Monedas Reliquias": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Joyeria/Gemas ===": "",
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Normal": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Fuego": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Agua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Planta": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Electrico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Hielo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Lucha": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Veneno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Tierra": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Volador": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Psiquico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Bicho": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Roca": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Fantasma": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Dragon": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Siniestro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Acero": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Gemas|Consigue 30 Gemas Hada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Joyeria/Piedras Evolutivas ===": "",
+ "aventura/Joyeria/Piedras Evolutivas|Consigue 10 Piedras Fuego": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Piedras Evolutivas|Consigue 10 Piedras Agua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Piedras Evolutivas|Consigue 10 Piedras Trueno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Piedras Evolutivas|Consigue 10 Piedras Hoja": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Piedras Evolutivas|Consigue 10 Piedras Lunar": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Piedras Evolutivas|Consigue 10 Piedras Solar": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Piedras Evolutivas|Consigue 10 Piedras Dia": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Piedras Evolutivas|Consigue 10 Piedras Noche": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Piedras Evolutivas|Consigue 10 Piedras Alba": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Joyeria/Piedras Evolutivas|Consigue 10 Piedras Hielo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/MegaEvolucion/MegaPiedras ===": "",
+ "aventura/MegaEvolucion/MegaPiedras|Consigue las 92 MegaPiedras": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/MegaEvolucion/MegaPulsera ===": "",
+ "aventura/MegaEvolucion/MegaPulsera|Consigue las 7 MegaPulseras": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/MegaEvolucion/MegaPulsera|Consigue las 10 MegaPulseras Caracteristicas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Poder Z/Cristal Z ===": "",
+ "aventura/Poder Z/Cristal Z|Consigue las 18 Cristalez Z": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Poder Z/Cristal Z|Consigue las 17 Cristalez Z Caracteristicos": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Poder Z/Pulsera Z ===": "",
+ "aventura/Poder Z/Pulsera Z|Consigue las 8 Pulseras Z": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Poder Z/Pulsera Z|Consigue las 7 Pulseras Z Caracteristicas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Teracristal/Teralitos ===": "",
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Normal": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Fuego": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Agua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Planta": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Electrico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Hielo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Lucha": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Veneno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Tierra": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Volador": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Psiquico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Bicho": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Roca": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Fantasma": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Dragon": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Siniestro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Acero": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Hada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/Teralitos|Consigue 100 Teralitos Astral": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Teracristal/TeraOrbe ===": "",
+ "aventura/Teracristal/TeraOrbe|Consigue el TeraOrbe": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/TeraOrbe|Consigue el Cristal Inactivo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Teracristal/TeraOrbe|Consigue el Colgante de Liko": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== aventura/Obj. Legendarios/Consigue La Energia Potenciadora ===": "",
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue Las 95 Celulas de Zygarde": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue Los 5 Nucleos de Zygarde": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Cubo de Zygarde": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Unidad de Reensamblaje": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Bicho": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Siniestro": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Dragon": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Electrico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Hada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Lucho": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Fuego": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Volador": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Fantasma": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Planta": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Tierra": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Hielo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Veneno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Psiquico": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Roca": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Acero": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Disco Agua": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Llama": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Linfa": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Trueno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Pradal": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Helada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Fuerte": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Toxica": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Terrax": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Cielo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Mental": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Bicho": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Petrea": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Terror": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Draco": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Oscura": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Acero": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Duende": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Tabla Legendaria": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Prisma Rojo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Prisma Azul": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Griseosfera": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Lustresfera": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Diamansfera": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Gran Griseosfera": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Gran Lustresfera": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Gran Diamansfera": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Cristal Dinamax": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Punta ADN": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue Las Riendas Union": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Necroluna": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Necrosol": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Espada Oxidada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Escudo Oxidada": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Mascara Horno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Mascara Fuente": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Mascara Cimiento": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Vasija de Castigo": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Meteorito": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Maleta de Pikachu": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Espejo Veraz": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Manuscrito Sombras": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Manuscrito Aguas": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El Rocio Bondad": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue La Gorra de Ash": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El PiroROM": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El CrioROM": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El HidroROM": {
+  "bolsa": 0,
+  "items": []
+ },
+ "aventura/Obj. Legendarios/Consigue La Energia Potenciadora|Consigue El FulgoROM": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== jefes ===": "",
+ "jefes|Derrota al Lider Brock": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota al Comandante Archer": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota al Rival Terry": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota a la Lider Misty": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota al Entrenador Brendan": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota al Lider Lt. Surge": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota a la Lider Erika": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota al Jefe Giovanni": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota a los Comandantes Archer y Ariana": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota a la Lider Sabrina": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota al Lider Koga": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota a la Entrenadora May": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota al Lider Blaine": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota a la Comandante Ariana": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota al Lider Clair": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota al Alto Mando Lorelei": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota al Alto Mando Bruno": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota al Alto Mando Agatha": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota al Alto Mando Lance": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota al Campeon Terry": {
+  "bolsa": 0,
+  "items": []
+ },
+ "jefes|Derrota a Red": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== torre/Formato Individual/Modo Estandar/Sin Legendarios ===": "",
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 1 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 5 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 10 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 15 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 20 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 25 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 30 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 35 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 40 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 45 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 50 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 60 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 70 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 80 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 90 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 100 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 110 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 120 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 130 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 140 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 150 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 160 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 170 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 180 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 190 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Sin Legendarios|Supera el Piso 200 en Formato Individual (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== torre/Formato Individual/Modo Estandar/Con Legendarios ===": "",
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 1 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 5 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 10 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 15 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 20 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 25 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 30 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 35 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 40 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 45 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 50 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 60 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 70 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 80 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 90 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 100 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 110 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 120 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 130 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 140 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 150 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 160 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 170 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 180 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 190 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Estandar/Con Legendarios|Supera el Piso 200 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== torre/Formato Individual/Modo Aleatorio/Sin Legendarios ===": "",
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 1 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 5 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 10 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 15 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 20 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 25 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 30 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 35 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 40 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 45 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 50 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 60 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 70 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 80 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 90 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 100 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 110 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 120 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 130 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 140 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 150 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 160 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 170 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 180 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 190 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Sin Legendarios|Supera el Piso 200 en Formato Individual (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== torre/Formato Individual/Modo Aleatorio/Con Legendarios ===": "",
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 1 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 5 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 10 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 15 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 20 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 25 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 30 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 35 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 40 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 45 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 50 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 60 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 70 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 80 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 90 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 100 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 110 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 120 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 130 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 140 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 150 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 160 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 170 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 180 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 190 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Individual/Modo Aleatorio/Con Legendarios|Supera el Piso 200 en Formato Individual (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== torre/Formato Dobles/Modo Estandar/Sin Legendarios ===": "",
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 1 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 5 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 10 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 15 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 20 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 25 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 30 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 35 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 40 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 45 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 50 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 60 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 70 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 80 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 90 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 100 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 110 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 120 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 130 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 140 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 150 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 160 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 170 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 180 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 190 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Sin Legendarios|Supera el Piso 200 en Formato Dobles (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== torre/Formato Dobles/Modo Estandar/Con Legendarios ===": "",
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 1 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 5 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 10 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 15 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 20 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 25 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 30 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 35 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 40 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 45 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 50 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 60 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 70 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 80 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 90 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 100 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 110 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 120 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 130 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 140 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 150 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 160 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 170 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 180 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 190 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Estandar/Con Legendarios|Supera el Piso 200 en Formato Dobles (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== torre/Formato Dobles/Modo Aleatorio/Sin Legendarios ===": "",
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 1 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 5 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 10 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 15 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 20 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 25 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 30 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 35 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 40 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 45 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 50 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 60 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 70 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 80 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 90 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 100 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 110 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 120 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 130 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 140 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 150 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 160 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 170 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 180 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 190 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Sin Legendarios|Supera el Piso 200 en Formato Dobles (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== torre/Formato Dobles/Modo Aleatorio/Con Legendarios ===": "",
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 1 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 5 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 10 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 15 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 20 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 25 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 30 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 35 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 40 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 45 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 50 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 60 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 70 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 80 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 90 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 100 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 110 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 120 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 130 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 140 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 150 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 160 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 170 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 180 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 190 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Dobles/Modo Aleatorio/Con Legendarios|Supera el Piso 200 en Formato Dobles (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== torre/Formato Cooperativo/Modo Estandar/Sin Legendarios ===": "",
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 1 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 5 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 10 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 15 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 20 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 25 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 30 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 35 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 40 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 45 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 50 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 60 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 70 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 80 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 90 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 100 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 110 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 120 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 130 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 140 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 150 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 160 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 170 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 180 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 190 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Sin Legendarios|Supera el Piso 200 en Formato Cooperativo (Modo Estandar y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== torre/Formato Cooperativo/Modo Estandar/Con Legendarios ===": "",
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 1 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 5 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 10 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 15 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 20 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 25 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 30 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 35 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 40 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 45 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 50 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 60 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 70 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 80 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 90 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 100 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 110 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 120 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 130 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 140 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 150 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 160 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 170 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 180 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 190 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Estandar/Con Legendarios|Supera el Piso 200 en Formato Cooperativo (Modo Estandar y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios ===": "",
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 1 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 5 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 10 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 15 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 20 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 25 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 30 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 35 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 40 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 45 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 50 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 60 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 70 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 80 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 90 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 100 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 110 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 120 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 130 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 140 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 150 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 160 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 170 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 180 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 190 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Sin Legendarios|Supera el Piso 200 en Formato Cooperativo (Modo Aleatorio y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios ===": "",
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 1 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 5 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 10 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 15 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 20 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 25 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 30 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 35 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 40 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 45 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 50 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 60 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 70 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 80 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 90 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 100 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 110 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 120 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 130 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 140 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 150 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 160 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 170 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 180 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 190 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Aleatorio/Con Legendarios|Supera el Piso 200 en Formato Cooperativo (Modo Aleatorio y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== torre/Formato Cooperativo/Modo Jefe/Sin Legendarios ===": "",
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 1 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 5 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 10 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 15 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 20 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 25 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 30 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 35 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 40 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 45 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 50 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 60 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 70 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 80 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 90 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 100 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 110 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 120 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 130 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 140 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 150 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 160 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 170 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 180 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 190 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Sin Legendarios|Supera el Piso 200 en Formato Cooperativo (Modo Jefe y Sin Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== torre/Formato Cooperativo/Modo Jefe/Con Legendarios ===": "",
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 1 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 5 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 10 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 15 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 20 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 25 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 30 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 35 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 40 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 45 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 50 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 60 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 70 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 80 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 90 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 100 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 110 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 120 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 130 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 140 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 150 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 160 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 170 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 180 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 190 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "torre/Formato Cooperativo/Modo Jefe/Con Legendarios|Supera el Piso 200 en Formato Cooperativo (Modo Jefe y Con Legendarios)": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== incursiones/Tier 1 ===": "",
+ "incursiones/Tier 1|Completa 1 Incursion de Tier 1": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 1|Completa 3 Incursiones de Tier 1": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 1|Completa 5 Incursiones de Tier 1": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 1|Completa 10 Incursiones de Tier 1": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 1|Completa 15 Incursiones de Tier 1": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 1|Completa 20 Incursiones de Tier 1": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 1|Completa 25 Incursiones de Tier 1": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 1|Completa 30 Incursiones de Tier 1": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 1|Completa 35 Incursiones de Tier 1": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 1|Completa 40 Incursiones de Tier 1": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 1|Completa 45 Incursiones de Tier 1": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 1|Completa 50 Incursiones de Tier 1": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== incursiones/Tier 2 ===": "",
+ "incursiones/Tier 2|Completa 1 Incursion de Tier 2": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 2|Completa 3 Incursiones de Tier 2": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 2|Completa 5 Incursiones de Tier 2": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 2|Completa 10 Incursiones de Tier 2": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 2|Completa 15 Incursiones de Tier 2": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 2|Completa 20 Incursiones de Tier 2": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 2|Completa 25 Incursiones de Tier 2": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 2|Completa 30 Incursiones de Tier 2": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 2|Completa 35 Incursiones de Tier 2": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 2|Completa 40 Incursiones de Tier 2": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 2|Completa 45 Incursiones de Tier 2": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 2|Completa 50 Incursiones de Tier 2": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== incursiones/Tier 3 ===": "",
+ "incursiones/Tier 3|Completa 1 Incursion de Tier 3": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 3|Completa 3 Incursiones de Tier 3": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 3|Completa 5 Incursiones de Tier 3": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 3|Completa 10 Incursiones de Tier 3": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 3|Completa 15 Incursiones de Tier 3": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 3|Completa 20 Incursiones de Tier 3": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 3|Completa 25 Incursiones de Tier 3": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 3|Completa 30 Incursiones de Tier 3": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 3|Completa 35 Incursiones de Tier 3": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 3|Completa 40 Incursiones de Tier 3": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 3|Completa 45 Incursiones de Tier 3": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 3|Completa 50 Incursiones de Tier 3": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== incursiones/Tier 4 ===": "",
+ "incursiones/Tier 4|Completa 1 Incursion de Tier 4": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 4|Completa 3 Incursiones de Tier 4": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 4|Completa 5 Incursiones de Tier 4": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 4|Completa 10 Incursiones de Tier 4": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 4|Completa 15 Incursiones de Tier 4": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 4|Completa 20 Incursiones de Tier 4": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 4|Completa 25 Incursiones de Tier 4": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 4|Completa 30 Incursiones de Tier 4": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 4|Completa 35 Incursiones de Tier 4": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 4|Completa 40 Incursiones de Tier 4": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 4|Completa 45 Incursiones de Tier 4": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 4|Completa 50 Incursiones de Tier 4": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== incursiones/Tier 5 ===": "",
+ "incursiones/Tier 5|Completa 1 Incursion de Tier 5": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 5|Completa 3 Incursiones de Tier 5": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 5|Completa 5 Incursiones de Tier 5": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 5|Completa 10 Incursiones de Tier 5": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 5|Completa 15 Incursiones de Tier 5": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 5|Completa 20 Incursiones de Tier 5": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 5|Completa 25 Incursiones de Tier 5": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 5|Completa 30 Incursiones de Tier 5": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 5|Completa 35 Incursiones de Tier 5": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 5|Completa 40 Incursiones de Tier 5": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 5|Completa 45 Incursiones de Tier 5": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 5|Completa 50 Incursiones de Tier 5": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== incursiones/Tier 6 ===": "",
+ "incursiones/Tier 6|Completa 1 Incursion de Tier 6": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 6|Completa 3 Incursiones de Tier 6": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 6|Completa 5 Incursiones de Tier 6": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 6|Completa 10 Incursiones de Tier 6": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 6|Completa 15 Incursiones de Tier 6": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 6|Completa 20 Incursiones de Tier 6": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 6|Completa 25 Incursiones de Tier 6": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 6|Completa 30 Incursiones de Tier 6": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 6|Completa 35 Incursiones de Tier 6": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 6|Completa 40 Incursiones de Tier 6": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 6|Completa 45 Incursiones de Tier 6": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 6|Completa 50 Incursiones de Tier 6": {
+  "bolsa": 0,
+  "items": []
+ },
+ "_=== incursiones/Tier 7 ===": "",
+ "incursiones/Tier 7|Completa 1 Incursion de Tier 7": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 7|Completa 3 Incursiones de Tier 7": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 7|Completa 5 Incursiones de Tier 7": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 7|Completa 10 Incursiones de Tier 7": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 7|Completa 15 Incursiones de Tier 7": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 7|Completa 20 Incursiones de Tier 7": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 7|Completa 25 Incursiones de Tier 7": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 7|Completa 30 Incursiones de Tier 7": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 7|Completa 35 Incursiones de Tier 7": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 7|Completa 40 Incursiones de Tier 7": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 7|Completa 45 Incursiones de Tier 7": {
+  "bolsa": 0,
+  "items": []
+ },
+ "incursiones/Tier 7|Completa 50 Incursiones de Tier 7": {
+  "bolsa": 0,
+  "items": []
+ }
+}

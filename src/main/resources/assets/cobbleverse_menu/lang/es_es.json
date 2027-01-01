@@ -1,0 +1,10 @@
+{
+  "key.cobbleverse_menu.open": "Abrir menú Cobbleverse",
+  "key.categories.cobbleverse_menu": "Cobbleverse Menu",
+  "item.cobbleverse_menu.reward_bag_1": "Bolsa de recompensas (Tier 1)",
+  "item.cobbleverse_menu.reward_bag_2": "Bolsa de recompensas (Tier 2)",
+  "item.cobbleverse_menu.reward_bag_3": "Bolsa de recompensas (Tier 3)",
+  "item.cobbleverse_menu.reward_bag_4": "Bolsa de recompensas (Tier 4)",
+  "item.cobbleverse_menu.reward_bag_5": "Bolsa de recompensas (Tier 5)",
+  "cobbleverse_menu.bag.tooltip": "Clic derecho para abrir"
+}

@@ -1,0 +1,380 @@
+{
+"aguav": {
+"mut": [
+"persim",
+"rawst"
+]
+},
+"apicot": {
+"mut": [
+"belue",
+"grepa"
+]
+},
+"belue": {
+"mut": [
+"nomel",
+"payapa"
+]
+},
+"cornn": {
+"mut": [
+"wiki",
+"bluk"
+]
+},
+"custap": {
+"mut": [
+"watmel",
+"chilan"
+]
+},
+"durin": {
+"mut": [
+"rabuta",
+"babiri"
+]
+},
+"eggant": {
+"mut": [
+"leppa",
+[
+"aguav",
+"figy",
+"mago",
+"wiki"
+]
+]
+},
+"enigma": {
+"mut": [
+"hopo",
+[
+"babiri",
+"charti",
+"chilan",
+"chople",
+"coba",
+"colbur",
+"haban",
+"kasib",
+"kebia",
+"occa",
+"passho",
+"payapa",
+"rindo",
+"roseli",
+"shuca",
+"tanga",
+"wacan",
+"yache"
+]
+]
+},
+"figy": {
+"mut": [
+"persim",
+"cheri"
+]
+},
+"ganlon": {
+"mut": [
+"watmel",
+"qualot"
+]
+},
+"grepa": {
+"mut": [
+"nomel",
+"yache"
+]
+},
+"hondew": {
+"mut": [
+"rabuta",
+"shuca"
+]
+},
+"hopo": {
+"mut": [
+"lum",
+"leppa"
+]
+},
+"iapapa": {
+"mut": [
+"persim",
+"aspear"
+]
+},
+"jaboca": {
+"mut": [
+"durin",
+"charti"
+]
+},
+"kee": {
+"mut": [
+"enigma",
+"kasib"
+]
+},
+"kelpsy": {
+"mut": [
+"cornn",
+"rindo"
+]
+},
+"lansat": {
+"mut": [
+"spelon",
+"chople"
+]
+},
+"leppa": {
+"mut": [
+"oran",
+[
+"bluk",
+"nanab",
+"pinap",
+"razz",
+"wepear"
+]
+]
+},
+"liechi": {
+"mut": [
+"pamtre",
+"kelpsy"
+]
+},
+"lum": {
+"mut": [
+"oran",
+[
+"aspear",
+"cheri",
+"chesto",
+"pecha",
+"rawst"
+]
+]
+},
+"mago": {
+"mut": [
+"persim",
+"pecha"
+]
+},
+"magost": {
+"mut": [
+"mago",
+"nanab"
+]
+},
+"maranga": {
+"mut": [
+"enigma",
+"wacan"
+]
+},
+"micle": {
+"mut": [
+"pamtre",
+"kebia"
+]
+},
+"nomel": {
+"mut": [
+"iapapa",
+"pinap"
+]
+},
+"pamtre": {
+"mut": [
+"cornn",
+"passho"
+]
+},
+"petaya": {
+"mut": [
+"durin",
+"hondew"
+]
+},
+"pomeg": {
+"mut": [
+"sitrus",
+"haban"
+]
+},
+"qualot": {
+"mut": [
+"magost",
+"roseli"
+]
+},
+"rabuta": {
+"mut": [
+"aguav",
+"wepear"
+]
+},
+"rowap": {
+"mut": [
+"belue",
+"coba"
+]
+},
+"salac": {
+"mut": [
+"spelon",
+"tamato"
+]
+},
+"sitrus": {
+"mut": [
+"lum",
+[
+"aguav",
+"figy",
+"iapapa",
+"mago",
+"wiki"
+]
+]
+},
+"spelon": {
+"mut": [
+"touga",
+"colbur"
+]
+},
+"starf": {
+"mut": [
+"pomeg",
+[
+"grepa",
+"hondew",
+"kelpsy",
+"qualot",
+"tamato"
+]
+]
+},
+"tamato": {
+"mut": [
+"touga",
+"occa"
+]
+},
+"touga": {
+"mut": [
+"figy",
+"razz"
+]
+},
+"watmel": {
+"mut": [
+"magost",
+"tanga"
+]
+},
+"wiki": {
+"mut": [
+"persim",
+"chesto"
+]
+},
+"oran": {
+"wild": "Todos los biomas"
+},
+"persim": {
+"wild": "Todos los biomas"
+},
+"cheri": {
+"wild": "Llanuras"
+},
+"wepear": {
+"wild": "Llanuras"
+},
+"chesto": {
+"wild": "Bosque"
+},
+"razz": {
+"wild": "Bosque"
+},
+"kebia": {
+"wild": "Bosque, Hongos, Tenebroso, Pantano"
+},
+"tanga": {
+"wild": "Bosque, Jungla, Pantano"
+},
+"pecha": {
+"wild": "Jungla, Pantano"
+},
+"nanab": {
+"wild": "Jungla, Pantano"
+},
+"rawst": {
+"wild": "Árido"
+},
+"pinap": {
+"wild": "Árido"
+},
+"shuca": {
+"wild": "Árido, Pradera"
+},
+"aspear": {
+"wild": "Montaña"
+},
+"bluk": {
+"wild": "Montaña, Taiga"
+},
+"chople": {
+"wild": "Montaña, Bambú, Taiga"
+},
+"babiri": {
+"wild": "Bambú, Montaña, Taiga"
+},
+"occa": {
+"wild": "Húmedo, Arenoso, Térmico, Volcánico"
+},
+"passho": {
+"wild": "Costa, Agua dulce, Isla, Océano"
+},
+"wacan": {
+"wild": "Pradera, Colinas, Cielo"
+},
+"rindo": {
+"wild": "Jungla, Templado, Frondoso"
+},
+"yache": {
+"wild": "Helado, Taiga"
+},
+"coba": {
+"wild": "Cumbre, Templado, Cielo"
+},
+"payapa": {
+"wild": "Desierto, Floral, Mágico, Sabana, Tenebroso"
+},
+"charti": {
+"wild": "Cuevas de estalactitas, Montaña, Arenoso, Volcánico"
+},
+"kasib": {
+"wild": "Cuevas de estalactitas, Frondoso, Tenebroso, Pantano, Taiga"
+},
+"haban": {
+"wild": "Jungla, Mágico, Montaña, Cielo, Volcánico"
+},
+"colbur": {
+"wild": "Badlands, Tenebroso, Taiga"
+},
+"chilan": {
+"wild": "Templado, Pradera"
+},
+"roseli": {
+"wild": "Solo como botín de Pokémon: Absol, Sableye, Deino, Scraggy, Zorua, Pancham, Impidimp, Morpeko y Nickit"
+}
+}

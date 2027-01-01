@@ -1,0 +1,294 @@
+[
+ {
+  "id": "leader_brock_019e",
+  "name": "Líder Brock",
+  "level": 14,
+  "type": "leader",
+  "optional": false,
+  "variants": [
+   "leader_brock_019e"
+  ]
+ },
+ {
+  "id": "rocket_admin_archer_002e",
+  "name": "Comandante Archer",
+  "level": 21,
+  "type": "team_rocket",
+  "optional": false,
+  "variants": [
+   "rocket_admin_archer_002e"
+  ]
+ },
+ {
+  "id": "rival_terry_014c",
+  "name": "Rival Terry",
+  "level": 21,
+  "type": "rival",
+  "optional": false,
+  "variants": [
+   "rival_terry_014c",
+   "rival_terry_014d",
+   "rival_terry_014e"
+  ]
+ },
+ {
+  "id": "leader_misty_019f",
+  "name": "Líder Misty",
+  "level": 27,
+  "type": "leader",
+  "optional": false,
+  "variants": [
+   "leader_misty_019f"
+  ]
+ },
+ {
+  "id": "trainer_brendan_0032",
+  "name": "Entrenador Brendan",
+  "level": 29,
+  "type": "rival",
+  "optional": false,
+  "variants": [
+   "trainer_brendan_0032"
+  ]
+ },
+ {
+  "id": "leader_lt_surge_01a0",
+  "name": "Líder Lt. Surge",
+  "level": 34,
+  "type": "leader",
+  "optional": false,
+  "variants": [
+   "leader_lt_surge_01a0"
+  ]
+ },
+ {
+  "id": "leader_erika_01a1",
+  "name": "Líder Erika",
+  "level": 44,
+  "type": "leader",
+  "optional": false,
+  "variants": [
+   "leader_erika_01a1"
+  ]
+ },
+ {
+  "id": "boss_giovanni_015c",
+  "name": "Jefe Giovanni",
+  "level": 46,
+  "type": "team_rocket",
+  "optional": false,
+  "variants": [
+   "boss_giovanni_015c"
+  ]
+ },
+ {
+  "id": "rival_terry_01b2",
+  "name": "Rival Terry",
+  "level": 55,
+  "type": "rival",
+  "optional": false,
+  "variants": [
+   "rival_terry_01b0",
+   "rival_terry_01b1",
+   "rival_terry_01b2"
+  ]
+ },
+ {
+  "id": "rocket_admin_archer_ariana_m000",
+  "name": "Comandantes Archer y Ariana",
+  "level": 55,
+  "type": "team_rocket",
+  "optional": false,
+  "variants": [
+   "rocket_admin_archer_ariana_m000"
+  ]
+ },
+ {
+  "id": "boss_giovanni_015d",
+  "name": "Jefe Giovanni",
+  "level": 56,
+  "type": "team_rocket",
+  "optional": false,
+  "variants": [
+   "boss_giovanni_015d"
+  ]
+ },
+ {
+  "id": "leader_sabrina_01a4",
+  "name": "Líder Sabrina",
+  "level": 59,
+  "type": "leader",
+  "optional": false,
+  "variants": [
+   "leader_sabrina_01a4"
+  ]
+ },
+ {
+  "id": "trainer_brendan_0039",
+  "name": "Entrenador Brendan",
+  "level": 63,
+  "type": "rival",
+  "optional": false,
+  "variants": [
+   "trainer_brendan_0039"
+  ]
+ },
+ {
+  "id": "leader_koga_01a2",
+  "name": "Líder Koga",
+  "level": 68,
+  "type": "leader",
+  "optional": false,
+  "variants": [
+   "leader_koga_01a2"
+  ]
+ },
+ {
+  "id": "trainer_may_003d",
+  "name": "Entrenadora May",
+  "level": 73,
+  "type": "rival",
+  "optional": false,
+  "variants": [
+   "trainer_may_003d"
+  ]
+ },
+ {
+  "id": "leader_blaine_01a3",
+  "name": "Líder Blaine",
+  "level": 76,
+  "type": "leader",
+  "optional": false,
+  "variants": [
+   "leader_blaine_01a3"
+  ]
+ },
+ {
+  "id": "rocket_admin_archer_0043",
+  "name": "Comandante Archer",
+  "level": 79,
+  "type": "team_rocket",
+  "optional": false,
+  "variants": [
+   "rocket_admin_archer_0043"
+  ]
+ },
+ {
+  "id": "rocket_admin_ariana_0044",
+  "name": "Comandante Ariana",
+  "level": 79,
+  "type": "team_rocket",
+  "optional": false,
+  "variants": [
+   "rocket_admin_ariana_0044"
+  ]
+ },
+ {
+  "id": "boss_giovanni_0045",
+  "name": "Jefe Giovanni",
+  "level": 80,
+  "type": "team_rocket",
+  "optional": false,
+  "variants": [
+   "boss_giovanni_0045"
+  ]
+ },
+ {
+  "id": "leader_clair_004a",
+  "name": "Líder Clair",
+  "level": 81,
+  "type": "leader",
+  "optional": false,
+  "variants": [
+   "leader_clair_004a"
+  ]
+ },
+ {
+  "id": "rival_terry_01b5",
+  "name": "Rival Terry",
+  "level": 81,
+  "type": "rival",
+  "optional": false,
+  "variants": [
+   "rival_terry_01b3",
+   "rival_terry_01b4",
+   "rival_terry_01b5"
+  ]
+ },
+ {
+  "id": "trainer_brendan_001a",
+  "name": "Entrenador Brendan",
+  "level": 82,
+  "type": "rival",
+  "optional": false,
+  "variants": [
+   "trainer_brendan_001a"
+  ]
+ },
+ {
+  "id": "elite_four_lorelei_004d",
+  "name": "Alto Mando Lorelei",
+  "level": 85,
+  "type": "e4",
+  "optional": false,
+  "variants": [
+   "elite_four_lorelei_004d",
+   "elite_four_lorelei_004e"
+  ]
+ },
+ {
+  "id": "elite_four_bruno_0050",
+  "name": "Alto Mando Bruno",
+  "level": 85,
+  "type": "e4",
+  "optional": false,
+  "variants": [
+   "elite_four_bruno_0050",
+   "elite_four_bruno_0051"
+  ]
+ },
+ {
+  "id": "elite_four_agatha_0053",
+  "name": "Alto Mando Agatha",
+  "level": 85,
+  "type": "e4",
+  "optional": false,
+  "variants": [
+   "elite_four_agatha_0053",
+   "elite_four_agatha_0054"
+  ]
+ },
+ {
+  "id": "elite_four_lance_0056",
+  "name": "Alto Mando Lance",
+  "level": 85,
+  "type": "e4",
+  "optional": false,
+  "variants": [
+   "elite_four_lance_0056",
+   "elite_four_lance_0057"
+  ]
+ },
+ {
+  "id": "champion_terry_01b6",
+  "name": "Campeón Terry",
+  "level": 85,
+  "type": "champ",
+  "optional": false,
+  "variants": [
+   "champion_terry_01b6",
+   "champion_terry_01b7",
+   "champion_terry_01b8"
+  ]
+ },
+ {
+  "id": "trainer_red_0003",
+  "name": "Red (opcional)",
+  "level": 100,
+  "type": "rival",
+  "optional": true,
+  "variants": [
+   "trainer_red_0003"
+  ]
+ }
+]

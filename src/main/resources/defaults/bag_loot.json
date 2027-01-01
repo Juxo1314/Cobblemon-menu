@@ -1,0 +1,213 @@
+{
+ "_ayuda": "Cada bolsa (tier1..tier5) da entre \"min_items\" y \"max_items\" objetos DISTINTOS sacados de su \"pool\" segun \"weight\" (mas peso = mas probable). De cada objeto salen entre \"min\" y \"max\" unidades. Los ids de abajo son solo ejemplos: cambialos por los tuyos (usa /listaritems para ver todos los ids del modpack).",
+ "tier1": {
+  "min_items": 1,
+  "max_items": 3,
+  "pool": [
+   {
+    "id": "minecraft:bread",
+    "min": 4,
+    "max": 8,
+    "weight": 30
+   },
+   {
+    "id": "minecraft:iron_ingot",
+    "min": 1,
+    "max": 3,
+    "weight": 25
+   },
+   {
+    "id": "cobblemon:poke_ball",
+    "min": 3,
+    "max": 6,
+    "weight": 30
+   },
+   {
+    "id": "cobblemon:potion",
+    "min": 1,
+    "max": 3,
+    "weight": 20
+   },
+   {
+    "id": "minecraft:coal",
+    "min": 3,
+    "max": 6,
+    "weight": 20
+   },
+   {
+    "id": "cobblemon:antidote",
+    "min": 1,
+    "max": 2,
+    "weight": 10
+   }
+  ]
+ },
+ "tier2": {
+  "min_items": 1,
+  "max_items": 3,
+  "pool": [
+   {
+    "id": "cobblemon:great_ball",
+    "min": 3,
+    "max": 6,
+    "weight": 30
+   },
+   {
+    "id": "minecraft:gold_ingot",
+    "min": 1,
+    "max": 3,
+    "weight": 25
+   },
+   {
+    "id": "cobblemon:super_potion",
+    "min": 1,
+    "max": 3,
+    "weight": 20
+   },
+   {
+    "id": "minecraft:emerald",
+    "min": 1,
+    "max": 3,
+    "weight": 15
+   },
+   {
+    "id": "cobblemon:rare_candy",
+    "min": 1,
+    "max": 1,
+    "weight": 5
+   },
+   {
+    "id": "minecraft:experience_bottle",
+    "min": 2,
+    "max": 4,
+    "weight": 15
+   }
+  ]
+ },
+ "tier3": {
+  "min_items": 2,
+  "max_items": 4,
+  "pool": [
+   {
+    "id": "cobblemon:ultra_ball",
+    "min": 3,
+    "max": 6,
+    "weight": 30
+   },
+   {
+    "id": "minecraft:diamond",
+    "min": 1,
+    "max": 2,
+    "weight": 20
+   },
+   {
+    "id": "cobblemon:hyper_potion",
+    "min": 1,
+    "max": 3,
+    "weight": 20
+   },
+   {
+    "id": "cobblemon:rare_candy",
+    "min": 1,
+    "max": 2,
+    "weight": 15
+   },
+   {
+    "id": "minecraft:emerald",
+    "min": 2,
+    "max": 5,
+    "weight": 20
+   },
+   {
+    "id": "minecraft:golden_apple",
+    "min": 1,
+    "max": 2,
+    "weight": 10
+   }
+  ]
+ },
+ "tier4": {
+  "min_items": 2,
+  "max_items": 4,
+  "pool": [
+   {
+    "id": "cobblemon:rare_candy",
+    "min": 2,
+    "max": 4,
+    "weight": 25
+   },
+   {
+    "id": "minecraft:diamond",
+    "min": 2,
+    "max": 4,
+    "weight": 25
+   },
+   {
+    "id": "cobblemon:max_potion",
+    "min": 1,
+    "max": 3,
+    "weight": 15
+   },
+   {
+    "id": "minecraft:netherite_scrap",
+    "min": 1,
+    "max": 2,
+    "weight": 8
+   },
+   {
+    "id": "cobblemon:quick_ball",
+    "min": 3,
+    "max": 6,
+    "weight": 15
+   },
+   {
+    "id": "minecraft:enchanted_golden_apple",
+    "min": 1,
+    "max": 1,
+    "weight": 3
+   }
+  ]
+ },
+ "tier5": {
+  "min_items": 2,
+  "max_items": 5,
+  "pool": [
+   {
+    "id": "cobblemon:rare_candy",
+    "min": 4,
+    "max": 8,
+    "weight": 25
+   },
+   {
+    "id": "minecraft:diamond",
+    "min": 4,
+    "max": 8,
+    "weight": 20
+   },
+   {
+    "id": "minecraft:netherite_ingot",
+    "min": 1,
+    "max": 1,
+    "weight": 8
+   },
+   {
+    "id": "cobblemon:master_ball",
+    "min": 1,
+    "max": 1,
+    "weight": 2
+   },
+   {
+    "id": "cobblemon:full_restore",
+    "min": 2,
+    "max": 4,
+    "weight": 15
+   },
+   {
+    "id": "minecraft:enchanted_golden_apple",
+    "min": 1,
+    "max": 2,
+    "weight": 6
+   }
+  ]
+ }
+}
