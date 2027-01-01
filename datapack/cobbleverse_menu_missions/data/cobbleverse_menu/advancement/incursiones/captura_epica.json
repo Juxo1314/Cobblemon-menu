@@ -1,0 +1,22 @@
+{
+ "parent": "cobbleverse_menu:incursiones/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:ender_pearl"
+  },
+  "title": {
+   "text": "Captura épica"
+  },
+  "description": {
+   "text": "Captura un Pokémon de una incursión."
+  },
+  "frame": "task",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "goal": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}
